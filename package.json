@@ -1,0 +1,50 @@
+{
+  "name": "monday-formula-rollup-helper",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js helper & CLI to extract monday.com GraphQL FormulaValue.display_value, roll up multi-currency subitems in exact integer cents, and compute invoice-ready totals.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "bin": {
+    "monday-rollup": "./bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "monday-com",
+    "graphql",
+    "formula-column",
+    "pdf-invoice",
+    "subitems",
+    "rollup",
+    "fintech",
+    "currency",
+    "nodejs"
+  ],
+  "author": "Anderson Education LLC",
+  "license": "MIT",
+  "homepage": "https://plugins.andersonfactory.com/invoice-rollup-calculator/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/benjaminanderson0802/monday-formula-rollup-helper.git"
+  },
+  "bugs": {
+    "url": "https://github.com/benjaminanderson0802/monday-formula-rollup-helper/issues"
+  }
+}
